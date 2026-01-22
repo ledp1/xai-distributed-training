@@ -1,0 +1,23 @@
+# Core ML Framework
+jax>=0.4.23
+jaxlib>=0.4.23
+flax>=0.8.0
+optax>=0.1.7
+
+# Data Processing
+numpy>=1.24.0
+datasets>=2.14.0
+tokenizers>=0.15.0
+
+# Monitoring & Visualization
+wandb>=0.15.0
+tensorboard>=2.14.0
+
+# Utilities
+tqdm>=4.66.0
+pyyaml>=6.0
+einops>=0.7.0
+
+# Testing
+pytest>=7.4.0
+pytest-xdist>=3.3.0

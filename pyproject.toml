@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xai-distributed-training"
+version = "0.1.0"
+description = "High-performance distributed training framework for reasoning models"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "jax>=0.4.23",
+    "jaxlib>=0.4.23",
+    "flax>=0.8.0",
+    "optax>=0.1.7",
+    "numpy>=1.24.0",
+    "datasets>=2.14.0",
+    "tokenizers>=0.15.0",
+    "wandb>=0.15.0",
+    "tensorboard>=2.14.0",
+    "tqdm>=4.66.0",
+    "pyyaml>=6.0",
+    "einops>=0.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-xdist>=3.3.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]

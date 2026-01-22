@@ -1,0 +1,54 @@
+# Model Configuration
+model:
+  vocab_size: 50257
+  d_model: 768
+  n_layers: 12
+  n_heads: 12
+  d_ff: 3072
+  max_seq_len: 2048
+  dropout_rate: 0.1
+  use_bias: false
+  layer_norm_epsilon: 1e-5
+  activation: "gelu"
+  use_chain_of_thought: true
+
+# Training Configuration
+training:
+  # Hyperparameters
+  learning_rate: 3e-4
+  weight_decay: 0.1
+  warmup_steps: 1000
+  max_steps: 100000
+  batch_size: 8
+  gradient_accumulation_steps: 1
+  max_grad_norm: 1.0
+  
+  # Optimization
+  optimizer: "adamw"
+  beta1: 0.9
+  beta2: 0.999
+  eps: 1e-8
+  
+  # Mixed precision
+  use_mixed_precision: true
+  
+  # Data
+  data_path: "data"
+  seq_length: 2048
+  num_workers: 4
+  prefetch_factor: 2
+  
+  # Checkpointing
+  save_dir: "checkpoints"
+  save_steps: 1000
+  save_total_limit: 3
+  
+  # Logging
+  log_dir: "logs"
+  log_steps: 10
+  eval_steps: 500
+  use_wandb: false
+  wandb_project: "xai-training"
+  
+  # Evaluation
+  eval_batch_size: 4
